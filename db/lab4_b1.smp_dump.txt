@@ -1,0 +1,13 @@
+
+State Machine - |lab4_tn6_wrapper|lab4_tn6:ilab4_tn6|X
+Name X.S5 X.S3 X.S4 
+X.S3 0 0 0 
+X.S4 0 1 1 
+X.S5 1 1 0 
+
+State Machine - |lab4_tn6_wrapper|lab4_tn6:ilab4_tn6|Y
+Name Y.S1 Y.S0 Y.S5 Y.S2 
+Y.S0 0 0 0 0 
+Y.S1 1 1 0 0 
+Y.S2 0 1 0 1 
+Y.S5 0 1 1 0 

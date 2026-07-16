@@ -1,0 +1,33 @@
+module lab4_b4_wrapper(
+input logic SW0, CLOCK_50,
+output logic [6:0]HEX0, HEX1
+);
+logic [3:0]counter;
+logic clk1hz;
+clk50hz_1s iclk50hz_1s(
+.clk50m(CLOCK_50),
+.clk1s(clk1hz)
+);
+lab_b4 ilab4_b4(
+.rst(SW0),
+.clk1hz(clk1hz),
+.w(counter)
+);
+led_tn4 iled_tn4(
+.i(counter),
+.HEX0[0](a),
+.HEX0[1](b),
+.HEX0[2](c),
+.HEX0[3](d),
+.HEX0[4](e),
+.HEX0[5](f),
+.HEX0[6](g),
+.HEX1[0](A),
+.HEX1[1](B),
+.HEX1[2](C),
+.HEX1[3](D),
+.HEX1[4](E),
+.HEX1[5](F),
+.HEX1[6](G)
+);
+endmodule

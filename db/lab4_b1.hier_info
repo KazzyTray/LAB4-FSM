@@ -1,0 +1,52 @@
+|lab4_tn6_wrapper
+CLOCK_50 => CLOCK_50.IN1
+SW0 => SW0.IN1
+SW1 => SW1.IN1
+LED0 <= lab4_tn6:ilab4_tn6.F
+LED1 <= lab4_tn6:ilab4_tn6.W
+
+
+|lab4_tn6_wrapper|clk50hz_1s:iclk50hz_1s
+clk50m => clk1s~reg0.CLK
+clk50m => i[0].CLK
+clk50m => i[1].CLK
+clk50m => i[2].CLK
+clk50m => i[3].CLK
+clk50m => i[4].CLK
+clk50m => i[5].CLK
+clk50m => i[6].CLK
+clk50m => i[7].CLK
+clk50m => i[8].CLK
+clk50m => i[9].CLK
+clk50m => i[10].CLK
+clk50m => i[11].CLK
+clk50m => i[12].CLK
+clk50m => i[13].CLK
+clk50m => i[14].CLK
+clk50m => i[15].CLK
+clk50m => i[16].CLK
+clk50m => i[17].CLK
+clk50m => i[18].CLK
+clk50m => i[19].CLK
+clk50m => i[20].CLK
+clk50m => i[21].CLK
+clk50m => i[22].CLK
+clk50m => i[23].CLK
+clk50m => i[24].CLK
+clk1s <= clk1s~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab4_tn6_wrapper|lab4_tn6:ilab4_tn6
+R => Y_next.S0.DATAB
+R => Y_next.S1.DATAB
+R => Y_next.S2.DATAB
+R => Selector0.IN1
+B => X_next.S3.DATAB
+B => X_next.S4.DATAB
+B => Selector1.IN1
+clk => X~1.DATAIN
+clk => Y~1.DATAIN
+F <= F.DB_MAX_OUTPUT_PORT_TYPE
+W <= W.DB_MAX_OUTPUT_PORT_TYPE
+
+

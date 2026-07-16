@@ -1,0 +1,18 @@
+module lab4_b5_wrapper(
+input logic SW0, CLOCK_50;
+output logic LED0
+);
+logic Z1;
+lab4_b5_fsm1 ilab4_b5_fsm1(
+.Z(Z1),
+.clk1hz(CLOCK_50)
+);
+logic Z2;
+lab4_b5_fsm2 ilab4_b5_fsm2(
+.Z2(Z2),
+.clk1hz(CLOCK_50)
+);
+logic Z;
+assign Z = Z1 & Z2;
+.Z(LED0);
+endmodule

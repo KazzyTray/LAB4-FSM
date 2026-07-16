@@ -1,0 +1,25 @@
+module lab4_b3(
+input logic clk1s, rst, 
+output logic [2:0] w,
+output logic a,b,c,d,e,f,g
+);
+logic [2:0] j = 3b'000;
+clk50hz_1s iclk50hz_1s(
+.clk1s(clk1s)
+);
+always_ff(@negedge clk1s) begin
+if(j == 3b'111) begin
+j <= 3'b000;
+end
+else if begin
+j <= j + 3'b001;
+end
+end
+always_ff(@negedge rst) begin
+j <= 3'b000;
+end
+assign w = j;
+led iled(
+.i(w)
+)
+endmodule
